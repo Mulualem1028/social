@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Social Media Links</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: hsl(0, 0%, 8%);
+            font-family: Inter, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px; /* responsive spacing */
+        }
+
+        .card {
+            background-color: hsl(0, 0%, 12%);
+            color: white;
+            width: 100%;
+            max-width: 400px;   /* responsive */
+            padding: 30px 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 12px;
+            margin-top: 15px;
+        }
+
+        td {
+            background-color: hsl(0, 0%, 20%);
+            padding: 12px 0;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        img {
+            width: 85px;
+            height: 85px;
+            border-radius: 50%;
+        }
+
+        h1 {
+            margin: 15px 0 5px;
+            font-size: 24px;
+        }
+
+        h2 {
+            margin: 0 0 15px;
+            color: hsl(75, 94%, 57%);
+            font-size: 15px;
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        /* Extra responsiveness for small phones */
+        @media (max-width: 350px) {
+            .card {
+                padding: 20px;
+            }
+            td {
+                font-size: 14px;
+                padding: 10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <img src="avatar-jessica.jpeg" alt="Profile Picture">
+        <h1>Jessica Randall</h1>
+        <h2>London, United Kingdom</h2>
+        <p>"Front-end developer and avid reader."</p>
+
+        <table>
+            <tr><td>GitHub</td></tr>
+            <tr><td>Frontend Mentor</td></tr>
+            <tr><td>LinkedIn</td></tr>
+            <tr><td>Twitter</td></tr>
+            <tr><td>Instagram</td></tr>
+        </table>
+    </div>
+</body>
+</html>
